@@ -7,10 +7,10 @@ import { Doctors } from '../models/doctors';
   providedIn: 'root'
 })
 export class DoctorserviceService {
-private baseurl1 = 'http://localhost:8082/api/v1/getall';
-  private baseurl2 = 'http://localhost:8082/api/v1/insert';
-  private baseurl3 = 'http://localhost:8082/api/v1/userlogin';
-   private baseurl4 = 'http://localhost:8082/api/v1/deletedoctor';
+private baseurl1 = "http://localhost:8082/api/doctor/getall";
+  private baseurl2 = 'http://localhost:8082/api/doctor/insert';
+  private baseurl3 = 'http://localhost:8082/api/doctor/login';
+   private baseurl4 = 'http://localhost:8082/api/doctor/deletedoctor';
  constructor(private http: HttpClient) { }
 
   getall(): Observable<any[]> {

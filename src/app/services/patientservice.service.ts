@@ -8,9 +8,9 @@ import { Patient } from '../models/patient';
 })
 export class PatientserviceService {
 
-  private baseurl1 = 'http://localhost:8082/api/v1/patients/getall';
-    private baseurl2 = 'http://localhost:8082/api/v1/patients/insert';
-     private baseurl3 = 'http://localhost:8082/api/v1/patients/deletepatients';
+  private baseurl1 = 'http://localhost:8082/api/patients/getall';
+    private baseurl2 = 'http://localhost:8082/api/patients/insert';
+     private baseurl3 = 'http://localhost:8082/api/patients/deletepatients';
    constructor(private http: HttpClient) { }
   
     getall(): Observable<any[]> {
